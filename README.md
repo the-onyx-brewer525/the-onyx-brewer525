@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm here ☕
 
-<!--
-**the-onyx-brewer525/the-onyx-brewer525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **the-onyx-brewer525**, a weekend warrior.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Reading the source is the best documentation
+- 🐛 Bug hunter by night
+- 🛠️ Build small, ship often
+- 👯 Looking to collaborate on open source
+
+## Tech
+
+`Echo` `PostgreSQL` `Python` `Django`
+
+---
+
+_Fish shell user._
